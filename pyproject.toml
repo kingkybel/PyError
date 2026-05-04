@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[metadata]
+name = "kingkybel-pyerror"
+
+[project]
+name = "kingkybel-pyerror"
+version = "0.1.1"
+description = "Robust error handling and exception management for Python"
+readme = "README.md"
+license = "GPL-2.0-only"
+authors = [
+    {name = "Dieter J Kybelksties", email = "github@kybelksties.com"}
+]
+keywords = ["python", "error-handling", "exceptions", "logging", "error-management"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+dependencies = [
+    "kingkybel-pyfundamentals",
+    "kingkybel-pyflashlogger",
+]
+
+[project.urls]
+Homepage = "https://github.com/kingkybel/PyError"
+
+[tool.setuptools]
+packages = ["error"]
+zip-safe = false
+
+[tool.setuptools.package-data]
+error = ["*.py"]
